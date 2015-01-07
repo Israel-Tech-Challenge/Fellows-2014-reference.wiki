@@ -1,0 +1,3 @@
+Welcome to the Fellows-2014-reference wiki!
+
+This is a living document containing useful information, links, et cetera related to the 2014-2015 ITC Fellows program. Great examples of content to add include: Tools and programs used or discussed, quick reference links, learning resources, lists of companies visited, best places to get a good falafel, funny stories (within reason - remember this is a public site) etc.
