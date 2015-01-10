@@ -30,3 +30,9 @@ A tutorial document sent before the program began.
 - [SQL Zoo](http://sqlzoo.net/wiki/Main_Page) - SQL basics (sent before the program began)
 - [W3C SQL Intro](http://www.w3schools.com/sql/sql_intro.asp) - Structured tutorial with exercises
 - [SQL Fiddle](http://sqlfiddle.com/) - SQL Environment for practice
+
+**Linear Algebra**
+
+- [Syllabus](https://d1b10bmlvqabco.cloudfront.net/attach/i1vvd2n539q5sf/i1vvdhu6xki55j/i2krde15hied/syllabus.pdf) - Recommended topics in Linear Algebra
+- [Linear Algebra on Khan Academy](https://www.khanacademy.org/math/linear-algebra)
+- [Linear Algebra by Jim Hefferon](http://joshua.smcvt.edu/linearalgebra/) - A free online Linear Algebra textbook
