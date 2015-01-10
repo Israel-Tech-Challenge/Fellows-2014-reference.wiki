@@ -10,6 +10,8 @@
 **C**
 
 - [Learn C](http://www.learn-c.org/) (for those with no past experience)
+- [Pointer Fun With Binky](http://goo.gl/0OexEi) - A comical claymation video explaining the basics of pointers
+- [Deep C](http://www.slideshare.net/mobile/olvemaudal/deep-c) - A series of slides covering some of the deeper subtleties and intricacies of the different implementations and specifications of C
 
 **Assembly**
 
