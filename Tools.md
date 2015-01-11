@@ -1,6 +1,7 @@
 **Programs**
 
 - [HxD](http://mh-nexus.de/en/hxd/) - Hex editor
+- [GMER](http://www.gmer.net/) - Rootkit detector and remover
 
 **Sites**
 
